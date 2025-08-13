@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/First-Axia-Project/static/css/main.7c06d662.css",
+    "main.js": "/First-Axia-Project/static/js/main.cd1960c5.js",
+    "index.html": "/First-Axia-Project/index.html",
+    "main.7c06d662.css.map": "/First-Axia-Project/static/css/main.7c06d662.css.map",
+    "main.cd1960c5.js.map": "/First-Axia-Project/static/js/main.cd1960c5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7c06d662.css",
+    "static/js/main.cd1960c5.js"
+  ]
+}
